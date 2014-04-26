@@ -42,7 +42,7 @@ In the following instructions I emanate you have downloaded version 3.4.4. If no
    cd /usr/local/squid  
    sudo mkdir ssl_cert  
    cd ssl_cert  
-   sudo openssl req -new -newkey rsa:1024 -days 3065 -nodes -x509 -keyout siri-api.pem -out siri-api.pem
+   sudo openssl req -new -newkey rsa:1024 -days 3065 -nodes -x509 -keyout siri-api.pem -out siri-api.pem  
    sudo chown -R squid:squid /usr/local/squid/ssl_cert
    
 8. To continue, you need to download the Siri-API files. I suggest to change to the home directory and doing the following  
