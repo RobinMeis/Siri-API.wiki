@@ -12,18 +12,21 @@ To write your own command, you have to add a new definition to the commands clas
 ##Use chat style
 To use the chat style you have to run the following code:
 
-  html = document(self.connection)  
-  html.title("Error")  
-  html.incoming(q)  
-  html.outgoing("Sorry, I don't know how to do that")  
-  html.send()  
+```
+html = document(self.connection)  
+html.title("Error")  
+html.incoming(q)  
+html.outgoing("Sorry, I don't know how to do that")  
+html.send()  
+```
 
 You can replace the texts with your own. All functions of html class expect strings. They can also come from variables.
 Instead of sending text, you can also send a redirect:
-
-  html = document (self.connection)  
-  html.redirect("http://target.com/test")  
-  html.send()
+```
+html = document (self.connection)  
+html.redirect("http://target.com/test")  
+html.send()
+```
 
 The HTML class also offers a HTTP request function:
   html.request("http://myurl")  
