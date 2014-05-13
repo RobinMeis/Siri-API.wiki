@@ -14,7 +14,7 @@ Since you will need to compile Squid Proxy on your own, you need to install the 
 sudo apt-get install build-essential  
 sudo apt-get install libssl-dev
 
-After that you need to install Squid Proxy. You can download the latest version from http://www.squid-cache.org/Versions/. I suggest to use Version 3.4.4 because I've done my sample setup with it. If you use another version you might have to change the configuration file. If you got it running with another version (with and without modifying the sample configuration file), please inform me by open an Issue on GitHub (https://github.com/HcDevel/Siri-API/pulls). Then I will add this version of Squid to the supported versions.
+After that you need to install Squid Proxy. You can download the latest version from http://www.squid-cache.org/Versions/. I suggest to use Version 3.4.4 because I've done my sample setup with it. If you use another version you might have to change the configuration file. If you got it running with another version (with and without modifying the sample configuration file), please inform me by open an Issue on GitHub (https://github.com/HcDevel/Siri-API/issues). Then I will add this version of Squid to the supported versions.
 In the following instructions I emanate you have downloaded version 3.4.4. If not, you have to change the paths in the instructions. This isn't too complicated.
 
 1. Download Squid (I would suggest to do this in your home directory)  
