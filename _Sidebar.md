@@ -1,5 +1,10 @@
+### General Information
+* [How does it work?](https://github.com/HcDevel/Siri-API/wiki/How-does-it-work%3F)
+* [TODO list](https://github.com/HcDevel/Siri-API/wiki/TODO)
+
 ### Version 2.x
 Will be released soon
 
 ### Version 1.x
-TODO: Add links
+* [Installation](https://github.com/HcDevel/Siri-API/wiki/Installation-(Version-1.x))
+* [Customize commands](https://github.com/HcDevel/Siri-API/wiki/Customize-commands-(Version-1.x))
