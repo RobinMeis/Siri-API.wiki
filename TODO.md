@@ -13,7 +13,7 @@ On this page you can find my TODO list and my next plans with Siri-API
   - [ ] Copy squid.conf from Hackworth's fork
   - [ ] Copy proxy.pac from Hackworth's fork
   - [ ] Add update check routine & auto updater
-    - [ ] Design & build version control system
+    - [ ] Design & build version control system ([Maybe based on GitHub releases](https://developer.github.com/v3/repos/releases/))
     - [ ] Implement check for updates
     - [ ] Show updates in chat style mode
     - [ ] Add auto updater from chat style mode
