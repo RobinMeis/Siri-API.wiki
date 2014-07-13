@@ -8,7 +8,7 @@ On this page you can find my TODO list and my next plans with Siri-API
 - [ ] Release Version 1.1.0
   - [x] Redesign code
   - [x] Introduce new class handler
-  - [ ] Deal with upper and lower cases #5 
+  - [x] Deal with upper and lower cases #5 
   - [ ] Add Yahoo! support
   - [x] Copy squid.conf from Hackworth's fork
   - [ ] Copy proxy.pac from Hackworth's fork
