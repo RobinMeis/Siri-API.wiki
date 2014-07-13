@@ -1,16 +1,24 @@
-On this page you can find my TODO list and my next plans with Siri API
-
-- [x] Fix bugs
+On this page you can find my TODO list and my next plans with Siri-API
+ 
+- [ ] Future enhancements, no target version defined yet
+  - [ ] Add own proxy server based on Python 3
+- [x] Release Version 1.0.3
   - [x] Solve Issue #6 
-- [ ] Add enhancements
-  - [ ] Deal with upper and lower cases #5 
-- [ ] Version 1.0.x
-  - [x] Solve Issue #6 
-  - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occour)
-- [ ] Version 1.1.0
+  - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occur)
+- [ ] Release Version 1.1.0
   - [x] Redesign code
   - [x] Introduce new class handler
-  - [ ] Improve search algorithm (Issue #5 and blog comment)
-- [ ] Version 1.1.1
+  - [ ] Deal with upper and lower cases #5 
+  - [ ] Add Yahoo! support
+  - [ ] Copy squid.conf from Hackworth's fork
+  - [ ] Copy proxy.pac from Hackworth's fork
+  - [ ] Add update check routine & auto updater
+    - [ ] Design & build version control system
+    - [ ] Implement check for updates
+    - [ ] Show updates in chat style mode
+    - [ ] Add auto updater from chat style mode
+- [ ] Release Version 1.1.1
+  - [ ] Recognize statements in any order
   - [ ] Make the title tag user definable (currently Siri-API)
   - [ ] Open a supported alternative to chat style
+  - [ ] Improve proxy.pac
