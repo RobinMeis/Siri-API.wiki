@@ -11,7 +11,9 @@ On this page you can find my TODO list and my next plans with Siri-API
   - [x] Deal with upper and lower cases #5 
   - [x] Copy squid.conf from Hackworth's fork
   - [x] Copy proxy.pac from Hackworth's fork
-  - [ ] Add Yahoo! support
+  - [x] Add Yahoo! support
+  - [ ] Long term test of Yahoo! support (in a previous implementation it didn't work every time I tried to use Yahoo!)
+  - [ ] Fix bugs which were brought by Yahoo! support
   - [ ] Add update check routine & auto updater
     - [ ] Design & build version control system ([Maybe based on GitHub releases](https://developer.github.com/v3/repos/releases/))
     - [ ] Implement check for updates
