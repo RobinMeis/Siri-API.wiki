@@ -9,7 +9,7 @@ On this page you can find my TODO list and my next plans with Siri API
   - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occour)
 - [ ] Version 1.1.0
   - [x] Redesign code
-  - [ ] Introduce new class handler
+  - [x] Introduce new class handler
   - [ ] Improve search algorithm (Issue #5 and blog comment)
 - [ ] Version 1.1.1
   - [ ] Make the title tag user definable (currently Siri-API)
