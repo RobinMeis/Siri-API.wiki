@@ -20,6 +20,7 @@ On this page you can find my TODO list and my next plans with Siri-API
     - [ ] Implement check for updates
     - [ ] Show updates in chat style mode
     - [ ] Add auto updater from chat style mode
+    - [ ] Add reminder service i.e. email to me or cal file
 - [ ] Release Version 1.1.1
   - [ ] Recognize statements in any order
   - [ ] Make the title tag user definable (currently Siri-API)
