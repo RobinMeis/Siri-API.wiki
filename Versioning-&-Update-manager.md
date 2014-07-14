@@ -9,7 +9,9 @@ To pass the compatibility information to the update manager of SiriAPI without u
 ```
 compatible:bool
 ```
-The compatibility information is stored in the first line of the description. If it can't be found the update is not displayed by the update manager.
+The compatibility information is stored in the first line of the description. If it can't be found, the update is not displayed by the update manager.
+
+When the user starts the update, the releases .zip file is downloaded from GitHub and extracted by the standard zipfile library of Python. After extracting it to directory temp, the directory SiriAPI gets deleted and replaces with the SiriAPI folder of temp. After that the temp directory is removed and SiriAPI gets restarted.
 ### Implementation & Testing
 For testing purposes I created a test repository where I uploaded some dummy text files with unimportant information to keep the versioning of SiriAPI clean.
 More information will follow soon...
