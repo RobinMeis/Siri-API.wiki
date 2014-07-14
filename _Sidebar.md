@@ -2,6 +2,7 @@
 **General Information**
 * [How does it work?](https://github.com/HcDevel/Siri-API/wiki/How-does-it-work%3F)
 * [TODO list](https://github.com/HcDevel/Siri-API/wiki/TODO)
+* [Versioning & Update manager](https://github.com/HcDevel/Siri-API/wiki/versioning)
 
 **Version 2.x**
 * Will be released soon
