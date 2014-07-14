@@ -4,9 +4,9 @@
 * [TODO list](https://github.com/HcDevel/Siri-API/wiki/TODO)
 * [Versioning & Update manager](https://github.com/HcDevel/Siri-API/wiki/versioning)
 
-**Version 2.x**
+**Version 1.1.x**
 * Will be released soon
 
-**[Version 1.x](https://github.com/HcDevel/Siri-API/wiki/About-version-1.x)**
+**[Version 1.0.x](https://github.com/HcDevel/Siri-API/wiki/About-version-1.x)**
 * [Installation](https://github.com/HcDevel/Siri-API/wiki/Installation-(Version-1.x))
 * [Customize commands](https://github.com/HcDevel/Siri-API/wiki/Customize-commands-(Version-1.x))
