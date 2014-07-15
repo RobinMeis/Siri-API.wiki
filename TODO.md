@@ -1,4 +1,4 @@
-On this page you can find my TODO list and my next plans with Siri-API
+On this page you can find my TODO list and my next plans with Siri-API. Feel free to fork my project, create a solution for one or more of these points and create for each done point a pull request to my repo.
  
 - [ ] Future enhancements, no target version defined yet
   - [ ] Add own proxy server based on Python 3
