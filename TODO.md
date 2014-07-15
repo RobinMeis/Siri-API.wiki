@@ -12,11 +12,11 @@ On this page you can find my TODO list and my next plans with Siri-API
   - [x] Copy squid.conf from Hackworth's fork
   - [x] Copy proxy.pac from Hackworth's fork
   - [x] Add Yahoo! support
-  - [ ] Long term test of Yahoo! support (in a previous implementation it didn't work every time I tried to use Yahoo!)
-  - [ ] Fix bugs which were brought by Yahoo! support
+  - [ ] Long term test of Yahoo! support (in a previous implementation it didn't work every time I tried to use Yahoo!, seems to work now)
+  - [ ] Fix bugs which were brought by Yahoo! support (not known yet)
   - [ ] Add update check routine & auto updater
-    - [ ] Design & build version control system ([Maybe based on GitHub releases](https://developer.github.com/v3/repos/releases/))
-      - [ ] Use [ https://api.github.com/repos/HcDevel/Siri-API/releases]( https://api.github.com/repos/HcDevel/Siri-API/releases)
+    - [x] Design version control system ([Find concept here](https://github.com/HcDevel/Siri-API/wiki/Versioning-&-Update-manager))
+      - [x] Use [ https://api.github.com/repos/HcDevel/Siri-API/releases]( https://api.github.com/repos/HcDevel/Siri-API/releases)
     - [ ] Implement check for updates
     - [ ] Show updates in chat style mode
     - [ ] Add auto updater from chat style mode
