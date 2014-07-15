@@ -1,0 +1,1 @@
+The installation instructions for version 1.1.x moved to [https://github.com/HcDevel/Siri-API/wiki/Installation-%28Version-1.x%29](https://github.com/HcDevel/Siri-API/wiki/Installation-%28Version-1.x%29)
