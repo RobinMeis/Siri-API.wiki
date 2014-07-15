@@ -26,3 +26,5 @@ On this page you can find my TODO list and my next plans with Siri-API
   - [ ] Make the title tag user definable (currently Siri-API)
   - [ ] Open a supported alternative to chat style
   - [ ] Improve proxy.pac (Set replace limit in server.py back to 1 again if only one host and port entry for squid is required)
+  - [ ] Add button to check for updates manually
+    - [ ] Improve web handler (not shure how, yet)
