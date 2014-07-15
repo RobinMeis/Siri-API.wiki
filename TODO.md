@@ -3,9 +3,13 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
 - [ ] Future enhancements, no target version defined yet
   - [ ] Add own proxy server based on Python 3
   - [ ] When I get bored: replace all " with '
-- [x] Release Version 1.0.3
-  - [x] Solve Issue #6 
-  - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occur)
+- [ ] Release Version 1.1.1
+  - [ ] Recognize statements in any order
+  - [ ] Make the title tag user definable (currently Siri-API)
+  - [ ] Open a supported alternative to chat style
+  - [ ] Improve proxy.pac (Set replace limit in server.py back to 1 again if only one host and port entry for squid is required)
+  - [ ] Add button to check for updates manually
+    - [ ] Improve web handler (not shure how, yet)
 - [ ] Release Version 1.1.0
   - [x] Redesign code
   - [x] Introduce new class handler
@@ -22,10 +26,6 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
     - [ ] Show updates in chat style mode
     - [ ] Add auto updater from chat style mode
     - [ ] Add reminder service i.e. email to me or cal file
-- [ ] Release Version 1.1.1
-  - [ ] Recognize statements in any order
-  - [ ] Make the title tag user definable (currently Siri-API)
-  - [ ] Open a supported alternative to chat style
-  - [ ] Improve proxy.pac (Set replace limit in server.py back to 1 again if only one host and port entry for squid is required)
-  - [ ] Add button to check for updates manually
-    - [ ] Improve web handler (not shure how, yet)
+- [x] Release Version 1.0.3
+  - [x] Solve Issue #6 
+  - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occur)
