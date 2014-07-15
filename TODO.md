@@ -2,6 +2,7 @@ On this page you can find my TODO list and my next plans with Siri-API
  
 - [ ] Future enhancements, no target version defined yet
   - [ ] Add own proxy server based on Python 3
+  - [ ] When I get bored: replace all " with '
 - [x] Release Version 1.0.3
   - [x] Solve Issue #6 
   - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occur)
