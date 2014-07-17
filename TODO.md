@@ -28,6 +28,9 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
     - [ ] Show updates in chat style mode
     - [ ] Add auto updater from chat style mode
     - [ ] Add reminder service i.e. email to me or cal file
+    - [ ] Send user agent
+    - [ ] Cache results for 24h
+    - [ ] Try API limit exceeded response in update manager
   - [ ] Update wiki
     - [ ] Wildcards are now passed in lowercase
   - [x] Add reload lock
