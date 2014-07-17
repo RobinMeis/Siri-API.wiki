@@ -31,7 +31,7 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
   - [ ] Update wiki
     - [ ] Wildcards are now passed in lowercase
   - [x] Add reload lock
-    - [ ] Write a wiki page
+    - [x] Write a wiki page (FAQ)
 - [x] Release Version 1.0.3
   - [x] Solve Issue #6 
   - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occur)
