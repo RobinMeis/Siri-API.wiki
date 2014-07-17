@@ -12,7 +12,7 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
   - [ ] Add button to check for updates manually
     - [ ] Improve web handler (not shure how, yet)
   - [ ] Fix Yahoo! Problem: /search?p=!+schalt+den+Brunnen+ein&amp;fr=iphone&amp;.tsrc=apple&amp;pcarrier=Vodafone.de&amp;pmcc=262&amp;pmnc=02
-  - [ ] Fix bug when accessing root directory (<host>:<port>/)
+  - [ ] Fix bug when accessing root directory (host:port/)
 - [ ] Release Version 1.1.0
   - [x] Redesign code
   - [x] Introduce new class handler
