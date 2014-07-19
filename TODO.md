@@ -3,6 +3,7 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
 - [ ] Future enhancements, no target version defined yet
   - [ ] Add own proxy server based on Python 3
   - [ ] When I get bored: replace all " with '
+  - [ ] Rewrite Header "server"
 - [ ] Release Version 1.1.1
   - [ ] Recognize statements in any order
   - [ ] Make the title tag user definable (currently Siri-API)
