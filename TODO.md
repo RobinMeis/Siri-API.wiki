@@ -4,7 +4,7 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
   - [ ] Add own proxy server based on Python 3
   - [ ] When I get bored: replace all " with '
   - [ ] Rewrite Header "server"
-  - [ ] Set first letter to upper (currently because the replacement it is lower)
+  - [ ] Set first letter to upper (currently because the replacement of the keyword it is lower)
 - [ ] Release Version 1.1.1
   - [ ] Recognize statements in any order
   - [ ] Make the title tag user definable (currently Siri-API)
