@@ -4,7 +4,6 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
   - [ ] Add own proxy server based on Python 3
   - [ ] When I get bored: replace all " with '
   - [ ] Rewrite Header "server"
-  - [ ] Set first letter to upper (currently because the replacement of the keyword it is lower)
 - [ ] Release Version 1.1.1
   - [ ] Recognize statements in any order
   - [ ] Make the title tag user definable (currently Siri-API)
@@ -39,6 +38,7 @@ On this page you can find my TODO list and my next plans with Siri-API. Feel fre
     - [ ] Wildcards are now passed in lowercase
   - [x] Add reload lock
     - [x] Write a wiki page (FAQ)
+  - [ ] Set first letter to upper in the returned q to user function(currently because the replacement of the keyword it is lower)
 - [x] Release Version 1.0.3
   - [x] Solve Issue #6 
   - [x] Freeze code and publish last release of 1.0.x (Only if no more problems occur)
