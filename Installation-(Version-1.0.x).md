@@ -1,5 +1,5 @@
 ***
-TODO: Refer to Version 2.x instructions
+Attention: SiriAPI does not work on iOS 8
 ***
 Siri-API is a tool which opens Siri for your own wishes WITHOUT the requirement of a Jailbreak. Basically it is like GoogolPlex but it is much more flexible since you can host it on your own computer.
 You need a Linux running computer (i.e. Raspberry Pi) and a Squid Proxy version compiled with SSL support. These versions aren't available from official package sources, so you have to compile it by yourself. You can follow the instructions below.
